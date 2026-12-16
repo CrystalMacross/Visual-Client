@@ -5,12 +5,7 @@
   "compatibilityLevel": "JAVA_21",
   "mixins": [],
   "client": [
-    "EnvironmentAttributeProbeMixin",
-    "HumanoidMobRendererMixin",
-    "LevelMixin",
-    "OptionInstanceMixin",
-    "OverlayTextureMixin",
-    "PackMixin"
+    "OverlayTextureMixin"
   ],
   "injectors": {
     "defaultRequire": 0

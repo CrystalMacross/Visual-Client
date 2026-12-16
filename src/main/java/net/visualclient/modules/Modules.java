@@ -20,12 +20,6 @@ import net.visualclient.modules.misc.ThemeModule;
 import net.visualclient.modules.player.AutoSprintModule;
 import net.visualclient.modules.player.SaturationModule;
 import net.visualclient.modules.player.ShulkerTooltipModule;
-import net.visualclient.modules.visuals.ArmorGlintModule;
-import net.visualclient.modules.visuals.FullbrightModule;
-import net.visualclient.modules.visuals.HideArmorModule;
-import net.visualclient.modules.visuals.PackMixerModule;
-import net.visualclient.modules.visuals.SkyColorModule;
-import net.visualclient.modules.visuals.WeatherModule;
 
 /** Every module of the client, in the order they appear in the menu. */
 public final class Modules {
@@ -35,13 +29,6 @@ public final class Modules {
 			new ArmorHudModule(),
 			new TotemCounterModule(),
 			new PotionHudModule(),
-			// Visuals
-			WeatherModule.INSTANCE,
-			SkyColorModule.INSTANCE,
-			ArmorGlintModule.INSTANCE,
-			PackMixerModule.INSTANCE,
-			FullbrightModule.INSTANCE,
-			HideArmorModule.INSTANCE,
 			// Player
 			new AutoSprintModule(),
 			new SaturationModule(),

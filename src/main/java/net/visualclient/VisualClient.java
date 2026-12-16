@@ -13,17 +13,13 @@ import net.minecraft.client.Minecraft;
 import net.minecraft.resources.Identifier;
 import net.visualclient.core.ClientModule;
 import net.visualclient.core.ConfigManager;
-import net.visualclient.glint.GlintTextures;
 import net.visualclient.gui.ClickGuiScreen;
 import net.visualclient.gui.HudEditorScreen;
-import net.visualclient.gui.PackMixerScreen;
 import net.visualclient.hud.HudModule;
 import net.visualclient.hud.HudRenderer;
 import net.visualclient.modules.Modules;
 import net.visualclient.modules.misc.ThemeModule;
 import net.visualclient.modules.player.ShulkerTooltipModule;
-import net.visualclient.modules.visuals.PackMixerModule;
-import net.visualclient.pack.PackMix;
 import net.visualclient.util.Log;
 
 import org.lwjgl.glfw.GLFW;
@@ -39,8 +35,6 @@ public final class VisualClient implements ClientModInitializer {
 		// 1. Load the saved settings first. The Pack Mixer must know its filters before the first resource load.
 		ConfigManager.init(FabricLoader.getInstance().getConfigDir(), Modules.ALL);
 		ConfigManager.load();
-		PackMix.load();
-		PackMix.setActive(PackMixerModule.INSTANCE.isEnabled());
 
 		// 2. Buttons inside module settings that open screens.
 		ThemeModule.openHudEditor = () -> {
@@ -51,10 +45,6 @@ public final class VisualClient implements ClientModInitializer {
 			for (HudModule m : Modules.hud()) {
 				m.resetPosition();
 			}
-		};
-		PackMixerModule.openMixer = () -> {
-			Minecraft mc = Minecraft.getInstance();
-			mc.setScreen(new PackMixerScreen(mc.screen));
 		};
 
 		// 3. Key to open the menu (Right Shift by default, can be changed in Controls).
@@ -85,7 +75,6 @@ public final class VisualClient implements ClientModInitializer {
 		for (ClientModule m : Modules.ALL) {
 			m.runTick();
 		}
-		GlintTextures.tick();
 		while (openMenuKey.consumeClick()) {
 			if (mc.screen == null) {
 				mc.setScreen(new ClickGuiScreen());

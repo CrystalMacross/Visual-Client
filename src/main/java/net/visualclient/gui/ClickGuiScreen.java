@@ -36,7 +36,7 @@ import net.visualclient.util.MiniJson;
 import net.visualclient.util.Smooth;
 
 /**
- * The main menu: one panel per category (Combat, Visuals, Player, Misc).
+ * The main menu: one panel per category (Combat, Player, Misc).
  * Left click switches a module, right click opens its settings. Every color setting has a HEX field.
  */
 public final class ClickGuiScreen extends Screen {

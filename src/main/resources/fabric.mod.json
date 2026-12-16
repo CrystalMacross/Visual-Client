@@ -3,7 +3,7 @@
   "id": "visualclient",
   "version": "${version}",
   "name": "Visual Client",
-  "description": "A modern client-side visual mod: weather, sky color, glint color, pack mixer, HUD modules and more. Press Right Shift in game.",
+  "description": "A modern client-side visual mod: HUD modules and more. Press Right Shift in game.",
   "authors": [
     "Visual Client"
   ],

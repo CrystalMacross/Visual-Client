@@ -3,7 +3,6 @@ package net.visualclient.core;
 /** Module categories, in the order they appear in the menu. */
 public enum Category {
 	COMBAT("Combat"),
-	VISUALS("Visuals"),
 	PLAYER("Player"),
 	MISC("Misc");
 
